@@ -1,5 +1,11 @@
 Here is a comprehensive list of effects the system supports. This will be updated and more effects are added.
 
+### Effect Builder 
+
+To aid you in creating and using these effects, I have released an [an extension on the Forge](https://forge.fantasygrounds.com/shop/items/1308/view) that can be used in conjunction with SoxMax's wonderful [Effect Builder](https://forge.fantasygrounds.com/shop/items/457/view) extension. These two extensions in combination allows you to build complex effects using a simple GUI. 
+
+A guide to using the Effect Builder [can be found here.](https://github.com/SoxMax/FG-Effect-Builder/blob/main/README.md). 
+
 ### Standard Effects
 
 | Effect         | Value  | Descriptors                                             | Notes                                                                                                                                                                                         |
