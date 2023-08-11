@@ -49,4 +49,4 @@ steps                                                                           
 * [damage type] = any damage type. if no damage type is specified, then the damage type is treated as untyped 'generic' damage.
 * [attack range] = immediate, short, long, very long
 * [weapon type] = light, medium, heavy
-* * If a roll has a modifier greater than 3, it will be converted to the appropriate difficulty reduction.
+* \* If a roll has a modifier greater than 3, it will be converted to the appropriate difficulty reduction.
