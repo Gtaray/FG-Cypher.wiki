@@ -65,3 +65,35 @@ If you specify "any" or "all" for the new stat, then the character will be allow
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | CONVERT(defense, [new stat]): [original stat] | When a character would make a defense roll matching the [original stat], the defense prompt will allow the player to select the [new stat] instead.                                                         |
 | CONVERT(cost, [new stat]): [original stat]    | When a character would spend stats for effort or to activate an ability, if the stat spent matches the [original stat], the player will be prompted to choose either the [original stat] or the [new stat]. |
+
+### Conditional Effects
+
+Both the IF and IFT functions test a condition, and if that condition is found to be true, then the rest of the effect is carried out. If the condition is not true, then it is ignored.
+
+Any IF and IFT conditions can inverted by specifying NOT prior to the effect (e.g. IF: NOT HALE or IF: NOT MIGHT(max))
+|Effect|Notes|
+|-|-|
+|IF: [condition or conditional operator]|Ignores the remainder of the effect components within the effect label, unless the source actor has the specified condition.|
+|IFT: [condition or conditional operator]|Ignores the remainder of the effect components within the effect label, unless the opposing actor has the specified condition.|
+
+
+|Effect|Notes|
+|-|-|
+|HALE|If the character is a PC, then this returns true if the character is hale. If the character is an NPC, this returns true if the NPC has greater than 66% of its hp remaining.|
+|IMPAIRED|If the character is a PC, then this returns true if the character is impaired. If the character is an NPC, this returns true if the NPC has between 33% and 66% of its hp remaining.|
+|DEBILITATED|If the character is a PC, then this returns true if the character is debilitated. If the character is an NPC, this returns true if the NPC has fewer than 33% of its hp remaining.|
+|WOUNDED|Returns true if the character has taken any damage.|
+|MIGHT([value OR "max"]) / MIGHT([> OR < OR >= OR <=][value OR "max"])|Compares the character's Might stat either to a given value (specified as [value]) or to the character's maximum Might (specified as "max"). Only works for PCs|
+|SPEED([value OR "max"]) / SPEED([> OR < OR >= OR <=][value OR "max"])|Compares the character's Speed stat either to a given value (specified as [value]) or to the character's maximum Speed (specified as "max"). Only works for PCs|
+|INTELLECT([value OR "max"]) / INTELLECT([> OR < OR >= OR <=][value OR "max"])|Compares the character's Intellect stat either to a given value (specified as [value]) or to the character's maximum Intellect (specified as "max"). Only works for PCs|
+|LEVEL([value]) / LEVEL([> OR < OR >= OR <=][value])|Compares an NPC's level to the given value [value]. Only works for NPCs|
+
+### Conditions
+These are singular effects that apply a combination of effects an easy to remember shorthand
+
+|Conditions|Effect|
+|-|-|
+|Dazed|Hinders attack and defense rolls made by this creature, or eases attacks made against this creature|
+|Staggered|Hinders Might attack and defense rolls made by this creature, or eases Might attacks made against this creature|
+|Frostbitten|Hinders Speed attack and defense rolls made by this creature, or eases Speed attacks made against this creature|
+|Confused|Hinders Intellect attack and defense rolls made by this creature, or eases Intellect attacks made against this creature|
