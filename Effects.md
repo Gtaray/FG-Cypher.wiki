@@ -1,5 +1,7 @@
 Here is a comprehensive list of effects the system supports. This will be updated and more effects are added.
 
+### Standard Effects
+
 | Effect         | Value  | Descriptors                                             | Notes                                                                                                                                                                                         |
 |----------------|--------|---------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**Roll Modification** |
