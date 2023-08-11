@@ -42,3 +42,11 @@ steps                                                                           
 | GRANTDISADV    | -      | [roll type] [stat] [skill]                              | Causes d20 rolls that target the creature with this effect to instead roll 2d20 and keep the lowest                                                                                           |
 |**NPC Modification** |
 | LEVEL          | Number | [roll type] [stat]                                      | Modifies the level of an NPC, which affects their difficulty                                                                                                                                  |
+
+* [roll type] = stat, skill, attack/atk, defense/def, init, heal
+* [stat] = might, speed, intellect
+* [skill] = any skill name
+* [damage type] = any damage type. if no damage type is specified, then the damage type is treated as untyped 'generic' damage.
+* [attack range] = immediate, short, long, very long
+* [weapon type] = light, medium, heavy
+* * If a roll has a modifier greater than 3, it will be converted to the appropriate difficulty reduction.
