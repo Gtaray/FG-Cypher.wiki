@@ -1,3 +1,6 @@
+# Effects
+Here is a comprehensive list of effects the system supports. This will be updated and more effects are added.
+
 | Effect         | Value  | Descriptors                                             | Notes                                                                                                                                                                                         |
 |----------------|--------|---------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**Roll Modification** |
@@ -50,3 +53,15 @@ steps                                                                           
 * [attack range] = immediate, short, long, very long
 * [weapon type] = light, medium, heavy
 * \* If a roll has a modifier greater than 3, it will be converted to the appropriate difficulty reduction.
+
+### Conversion Effects
+
+These effects allow a character to swap one stat out for another. "Original stat" refers to the stat the stat that would be used if there were no conversion effect. "New stat" refers to the stat that the player can choose to use instead of the original stat.
+
+If you specify "any" or "all" for the original stat, the player will be prompted when any stat is used for the given action
+If you specify "any" or "all" for the new stat, then the character will be allowed to choose any stat to replace the original stat with for the given action
+
+| Effect                                        | Notes                                                                                                                                                                                                       |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| CONVERT(defense, [new stat]): [original stat] | When a character would make a defense roll matching the [original stat], the defense prompt will allow the player to select the [new stat] instead.                                                         |
+| CONVERT(cost, [new stat]): [original stat]    | When a character would spend stats for effort or to activate an ability, if the stat spent matches the [original stat], the player will be prompted to choose either the [original stat] or the [new stat]. |
