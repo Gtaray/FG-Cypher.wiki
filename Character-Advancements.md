@@ -2,6 +2,8 @@ All of the standard character advancement options can be handled automatically. 
 
 Below are examples of the various advancements and how you can take them.
 
+## Core Advancements
+
 ### Increase Stats
 
 This advancement lets you allocate four stat points to any of your pools.
@@ -25,6 +27,8 @@ This advancement gives lets you select which edge you would like to increase by 
 This advancement will allow you to gain training in a skill you already have, gain training in a new skill, or gain training in an ability that require some kind of d20 roll.
 
 ![advancements_skill](https://github.com/Gtaray/FG-Cypher/assets/1416356/cddba912-f7ab-4a03-b335-d3305ae460de)
+
+## Other Options
 
 ### Select a New Ability
 
