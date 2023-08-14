@@ -91,12 +91,13 @@ Any IF and IFT conditions can inverted by specifying NOT prior to the effect (e.
 | DEBILITATED                                         | If the character is a PC, then this returns true if the character is debilitated. If the character is an NPC, this returns true if the NPC has fewer than 33% of its hp remaining.   |
 | WOUNDED                                             | Returns true if the character has taken any damage.                                                                                                                                  |
 | MIGHT([value OR "max"])                             | Compares the character's Might stat be equal to either to a given value (specified as [value]) or to the character's maximum Might (specified as "max"). Only works for PCs          |
-| MIGHT([> OR < OR >= OR <=][value OR "max"])         | As above, but compares based on the specified comparison operation                                                                                                                   |
+| MIGHT([> OR < OR >= OR <=][value OR "max"])         | As above, but compares based on the specified comparison operation |
 | SPEED([value OR "max"])                             | Compares the character's Speed stat to be equal either to a given value (specified as [value]) or to the character's maximum Speed (specified as "max"). Only works for PCs          |
-| SPEED([> OR < OR >= OR <=][value OR "max"])         | As above, but compares based on the specified comparison operation                                                                                                                   |
+| SPEED([> OR < OR >= OR <=][value OR "max"])         | As above, but compares based on the specified comparison operation |
 | INTELLECT([value OR "max"])                         | Compares the character's Intellect stat to be equal either to a given value (specified as [value]) or to the character's maximum Intellect (specified as "max"). Only works for PCs  |
-| INTELLECT([> OR < OR >= OR <=][value OR "max"])     | As above, but compares based on the specified comparison operation                                                                                                                   |
-| LEVEL([value]) / LEVEL([> OR < OR >= OR <=][value]) | Compares an NPC's level to the given value [value]. Only works for NPCs                                                                                                              |
+| INTELLECT([> OR < OR >= OR <=][value OR "max"])     | As above, but compares based on the specified comparison operation |
+| LEVEL([value]) | Compares an NPC's Level to be equal to a given value (specified as [value]). Only works for NPCs |
+| LEVEL([> OR < OR >= OR <=][value]) | As above, but compares based on the specified comparison operation |
 
 ### Conditions
 These are singular effects that apply a combination of effects an easy to remember shorthand
