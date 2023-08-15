@@ -40,7 +40,7 @@ A guide to using the Effect Builder [can be found here.](https://github.com/SoxM
 | SUPERARMOR     | Number | [stat] [damage type]                                    | A character's super armor is immune to all damage piercing effect. DOES NOT ADD ARMOR                                                                                                         |
 | IMMUNE         | Number | [damage type] "all"                                     | Takes 0 damage of the specified type. If no damage type is specified then this grants immunity to untyped 'generic' damage.                                                                   |
 | VULN           | Number | [damage type] "all"                                     | Take increased damage of the specified type. If no damage type is specified then this grants immunity to untyped 'generic' damage.                                                            |
-steps                                                                                                                                   |
+                                                                                                                                   |
 |**Training Modification** |
 | TRAIN          | -      | [roll type] [stat] [attack range] [weapon type] [skill] | Train in a specific type of roll (stacks with other training).                                                                                                                                |
 | SPEC           | -      | [roll type] [stat] [attack range] [weapon type] [skill] | Specialize in a specific type of roll.                                                                                                                                                        |
